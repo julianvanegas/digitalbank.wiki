@@ -22,7 +22,7 @@ git checkout main
 ```bash
 git checkout -b prefijo/nombre-de-tu-nueva-rama
 ```
-> <sup>Los prefijos pueden ser: `feature/*`, `work/*`, `bugfix/*`, `hotfix/*` o `task/*`.</sup>
+> <sup>Los prefijos pueden ser: `feature/`, `work/`, `bugfix/`, `hotfix/` o `task/`.</sup>
 
 3. **Guardar cambios:** Trabaja en tu código y registra los cambios localmente ejecutando:
 ```bash
