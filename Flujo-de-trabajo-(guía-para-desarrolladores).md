@@ -17,9 +17,16 @@ Esta guía establece el estándar de trabajo del equipo para garantizar la calid
 
 1. **Crear la rama:** A partir de `develop` o `quality` según sea el caso, crea tu rama local de trabajo.
 
-2. **Guardar cambios:** Trabaja en tu código y registra los cambios localmente ejecutando `git add .` y luego `git commit -m "mensaje"`.
+2. **Guardar cambios:** Trabaja en tu código y registra los cambios localmente ejecutando:
+```bash
+git add .
+git commit -m "mensaje"
+```
 
-3. **Subir código:** Envía tu rama al repositorio remoto utilizando el comando `git push origin nombre-de-tu-rama`.
+3. **Subir código:** Envía tu rama al repositorio remoto utilizando el comando:
+```bash
+git push origin nombre-de-tu-rama
+```
 
 
 ## 3. Automatizaciones desde ramas de trabajo hacia `develop`.
