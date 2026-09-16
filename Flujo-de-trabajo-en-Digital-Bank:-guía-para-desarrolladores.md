@@ -8,22 +8,34 @@ Esta guía establece el estándar de trabajo del equipo para garantizar la calid
 
 * **Ramas de trabajo (Work Branches):** Cualquier nueva funcionalidad debe desarrollarse en una rama de trabajo que sale de `develop` y vuelve a `develop`. Y cualquier nueva corrección deben realizarse en una rama de trabajo que sale de `quality` y vuelve a `quality`.
 
-* **Nomenclatura:** Las ramas de trabajo deben utilizar obligatoriamente uno de los siguientes prefijos para que las automatizaciones las detecten: `feature/*`, `work/*`, `bugfix/*` o `task/*`.
+* **Nomenclatura:** Las ramas de trabajo deben utilizar obligatoriamente uno de los siguientes prefijos para que las automatizaciones las detecten: `feature/*`, `work/*`, `bugfix/*`, `hotfix/*` o `task/*`.
 
 
 ## 2. Paso a paso para desarrollar una tarea
 
-1. **Crear la rama:** A partir de `develop` o `quality` según sea el caso, crea tu rama local de trabajo.
+1. **Ubicar la rama de partida:** Iniciar en `develop` para desarrollo o `quality` para pruebas.
+```bash
+git checkout main
+```
 
-2. **Guardar cambios:** Trabaja en tu código y registra los cambios localmente ejecutando:
+2. **Crear la rama:** A partir de `develop` o `quality` según sea el caso, crea tu rama local de trabajo.
+```bash
+git checkout -b prefijo/nombre-de-tu-nueva-rama
+```
+> <sup>Los prefijos pueden ser: `feature/*`, `work/*`, `bugfix/*`, `hotfix/*` o `task/*`.</sup>
+
+3. **Guardar cambios:** Trabaja en tu código y registra los cambios localmente ejecutando:
 ```bash
 git add .
+```
+
+```bash
 git commit -m "mensaje"
 ```
 
-3. **Subir código:** Envía tu rama al repositorio remoto utilizando el comando:
+4. **Subir código:** Envía tu rama al repositorio remoto utilizando el comando:
 ```bash
-git push origin nombre-de-tu-rama
+git push origin prefijo/nombre-de-tu-rama
 ```
 
 
