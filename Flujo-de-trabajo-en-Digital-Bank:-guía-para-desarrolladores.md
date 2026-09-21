@@ -15,12 +15,12 @@ Esta guía establece el estándar de trabajo del equipo para garantizar la calid
 
 1. **Ubicar la rama de partida:** Iniciar en `develop` para desarrollo o `quality` para pruebas.
 ```bash
-git checkout main
+git checkout nombre-de-la-rama-de-partida
 ```
 
 2. **Crear la rama:** A partir de `develop` o `quality` según sea el caso, crea tu rama local de trabajo.
 ```bash
-git checkout -b prefijo/nombre-de-tu-nueva-rama
+git checkout -b prefijo/nombre-de-tu-rama-nueva
 ```
 > <sup>Los prefijos pueden ser: `feature/`, `work/`, `bugfix/`, `hotfix/` o `task/`.</sup>
 
