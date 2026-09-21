@@ -49,6 +49,11 @@ El paso de tu rama de trabajo local hacia el entorno de desarrollo cuenta con in
 
 * **Revisores del PR:** No es necesario asignar revisores manualmente; la automatización se encarga de asignar automáticamente a los desarrolladores que deben aprobar tus cambios.
 
+* **Aprobación del PR:** Una vez que tu Pull Request sea aprobado, se integrará automáticamente en la rama develop. Para reflejar estos cambios en tu entorno local, cambia a tu rama de trabajo y actualízala con el siguiente comando:
+```bash
+git pull
+```
+
 
 ## 4. Flujo manual hacia ramas superiores `quality` y `main`.
 
