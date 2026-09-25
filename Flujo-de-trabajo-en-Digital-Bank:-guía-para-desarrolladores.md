@@ -14,27 +14,27 @@ Esta guía establece el estándar de trabajo del equipo para garantizar la calid
 ## 2. Paso a paso para desarrollar una tarea
 
 1. **Ubicar la rama de partida:** Iniciar en `develop` para desarrollo o `quality` para pruebas.
-```bash
+```shell
 git checkout nombre-de-la-rama-de-partida
 ```
 
 2. **Crear la rama:** A partir de `develop` o `quality` según sea el caso, crea tu rama local de trabajo.
-```bash
+```shell
 git checkout -b prefijo/nombre-de-tu-rama-nueva
 ```
 > <sup>Los prefijos pueden ser: `feature/`, `work/`, `bugfix/`, `hotfix/` o `task/`.</sup>
 
 3. **Guardar cambios:** Trabaja en tu código y registra los cambios localmente ejecutando:
-```bash
+```shell
 git add .
 ```
 
-```bash
+```shell
 git commit -m "mensaje"
 ```
 
 4. **Subir código:** Envía tu rama al repositorio remoto utilizando el comando:
-```bash
+```shell
 git push origin prefijo/nombre-de-tu-rama
 ```
 
@@ -50,7 +50,7 @@ El paso de tu rama de trabajo local hacia el entorno de desarrollo cuenta con in
 * **Revisores del PR:** No es necesario asignar revisores manualmente; la automatización se encarga de asignar automáticamente a los desarrolladores que deben aprobar tus cambios.
 
 * **Aprobación del PR:** Una vez que tu Pull Request sea aprobado, se integrará automáticamente en la rama develop. Para reflejar estos cambios en tu entorno local, cambia a tu rama de trabajo y actualízala con el siguiente comando:
-```bash
+```shell
 git pull
 ```
 
