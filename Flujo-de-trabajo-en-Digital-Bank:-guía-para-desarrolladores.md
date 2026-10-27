@@ -1,5 +1,3 @@
-# Flujo de trabajo en DigitalBank
-
 Esta guía resume el flujo de desarrollo, revisión y promoción de cambios en DigitalBank. El objetivo es mantener trazabilidad, calidad y estabilidad en cada entorno.
 
 ## 1. Ramas y entornos
