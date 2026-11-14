@@ -1,4 +1,4 @@
-Este indíce reúne las decisiones de arquitectura significativas del backend de DigitalBank: por qué se tomaron, qué alternativas se descartaron y qué consecuencias aceptó el equipo al tomarlas.
+Este directorio reúne las decisiones de arquitectura significativas del backend de DigitalBank: por qué se tomaron, qué alternativas se descartaron y qué consecuencias aceptó el equipo al tomarlas.
 
 **Cada ADR es inmutable.** Si una decisión cambia, no se edita el registro existente: se añade uno nuevo que lo reemplaza y el anterior pasa a estado `superseded`. Lo único que se modifica sobre un ADR ya publicado es su estado.
 
@@ -6,9 +6,9 @@ Este indíce reúne las decisiones de arquitectura significativas del backend de
 
 | ID | Título | Estado | Fecha |
 | --- | --- | --- | --- |
-| [ADR-0001](../blob/develop/docs/adr/0001-adoptar-monolito-modular-por-dominios.md) | Adoptar un monolito modular organizado por dominios | `accepted` | 2026-09-05 |
-| [ADR-0002](../blob/develop/docs/adr/0002-dividir-dominio-identidad-y-fijar-dependencias.md) | Dividir el dominio de identidad y fijar reglas de dependencia entre módulos | `accepted` | 2026-09-10 |
-| [ADR-0003](../blob/develop/docs/adr/0003-usar-neon-como-plataforma-postgresql.md) | Usar Neon como plataforma gestionada de PostgreSQL | `accepted` | 2026-09-17 |
+| [ADR-0001](0001-adoptar-monolito-modular-por-dominios.md) | Adoptar un monolito modular organizado por dominios | `accepted` | 2026-09-05 |
+| [ADR-0002](0002-dividir-dominio-identidad-y-fijar-dependencias.md) | Dividir el dominio de identidad y fijar reglas de dependencia entre módulos | `accepted` | 2026-09-10 |
+| [ADR-0003](0003-usar-neon-como-plataforma-postgresql.md) | Usar Neon como plataforma gestionada de PostgreSQL | `accepted` | 2026-09-17 |
 | [ADR-0004](0004-transferir-en-dos-pasos-con-segundo-factor.md) | Transferir en dos pasos con segundo factor y permitir que `transactions` use `auth.api` | `accepted` | 2026-10-17 |
 
 ## Estados posibles
