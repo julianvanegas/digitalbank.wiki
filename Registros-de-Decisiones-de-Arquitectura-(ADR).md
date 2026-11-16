@@ -6,12 +6,12 @@ Esta Wiki reúne las decisiones de arquitectura significativas del backend de Di
 
 | ID | Título | Estado | Fecha |
 | --- | --- | --- | --- |
-| [ADR-0001](../docs/adr/0001-adoptar-monolito-modular-por-dominios.md) | Adoptar un monolito modular organizado por dominios | `accepted` | 2026-09-05 |
-| [ADR-0002](0002-dividir-dominio-identidad-y-fijar-dependencias.md) | Dividir el dominio de identidad y fijar reglas de dependencia entre módulos | `accepted` | 2026-09-10 |
-| [ADR-0003](0003-usar-neon-como-plataforma-postgresql.md) | Usar Neon como plataforma gestionada de PostgreSQL | `accepted` | 2026-09-17 |
-| [ADR-0004](0004-transferir-en-dos-pasos-con-segundo-factor.md) | Transferir en dos pasos con segundo factor y permitir que `transactions` use `auth.api` | `accepted` | 2026-10-17 |
-| [ADR-0005](0005-topes-transaccionales-por-tipo-de-movimiento-y-de-cuenta.md) | Topes transaccionales por tipo de movimiento y de cuenta, y transferencias de un administrador en nombre del cliente | `accepted` | 2026-11-14 |
-| [ADR-0006](0006-retirar-en-dos-pasos-con-confirmacion-propia.md) | Retirar en dos pasos con una confirmación propia, con el código del titular y los topes del cliente | `proposed` | 2026-11-15 |
+| [ADR-0001](../tree/main/docs/adr/0001-adoptar-monolito-modular-por-dominios.md) | Adoptar un monolito modular organizado por dominios | `accepted` | 2026-09-05 |
+| [ADR-0002](../tree/main/docs/adr/0002-dividir-dominio-identidad-y-fijar-dependencias.md) | Dividir el dominio de identidad y fijar reglas de dependencia entre módulos | `accepted` | 2026-09-10 |
+| [ADR-0003](../tree/main/docs/adr/0003-usar-neon-como-plataforma-postgresql.md) | Usar Neon como plataforma gestionada de PostgreSQL | `accepted` | 2026-09-17 |
+| [ADR-0004](../tree/main/docs/adr/0004-transferir-en-dos-pasos-con-segundo-factor.md) | Transferir en dos pasos con segundo factor y permitir que `transactions` use `auth.api` | `accepted` | 2026-10-17 |
+| [ADR-0005](../tree/main/docs/adr/0005-topes-transaccionales-por-tipo-de-movimiento-y-de-cuenta.md) | Topes transaccionales por tipo de movimiento y de cuenta, y transferencias de un administrador en nombre del cliente | `accepted` | 2026-11-14 |
+| [ADR-0006](../tree/main/docs/adr/0006-retirar-en-dos-pasos-con-confirmacion-propia.md) | Retirar en dos pasos con una confirmación propia, con el código del titular y los topes del cliente | `proposed` | 2026-11-15 |
 
 ## Estados posibles
 
